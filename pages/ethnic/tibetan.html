@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藏族文献专题 - 四川藏羌彝族灾害学史料</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .breadcrumb {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .breadcrumb a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            margin: 0 0.5rem;
+            color: #999;
+        }
+
+        /* 英雄区域 */
+        .hero-section {
+            background: linear-gradient(135deg, #c62828 0%, #e53935 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(198, 40, 40, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '🏔️';
+            position: absolute;
+            font-size: 15rem;
+            opacity: 0.1;
+            right: -3rem;
+            top: -3rem;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .hero-stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* 内容布局 */
+        .content-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+        }
+
+        /* 侧边导航 */
+        .sidebar-nav {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            height: fit-content;
+            position: sticky;
+            top: 2rem;
+        }
+
+        .sidebar-nav h3 {
+            color: #c62828;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .nav-list {
+            list-style: none;
+        }
+
+        .nav-item {
+            margin-bottom: 0.8rem;
+        }
+
+        .nav-item a {
+            color: #333;
+            text-decoration: none;
+            display: block;
+            padding: 0.6rem 0.8rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .nav-item a:hover, .nav-item a.active {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        /* 主内容区 */
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        /* 介绍卡片 */
+        .intro-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .intro-card h2 {
+            color: #c62828;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-content {
+            color: #555;
+            line-height: 1.9;
+        }
+
+        .intro-content p {
+            margin-bottom: 1rem;
+        }
+
+        /* 区域分类 */
+        .region-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .region-section h2 {
+            color: #c62828;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .region-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .region-tab {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            background: none;
+            color: #666;
+            font-size: 1rem;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .region-tab.active {
+            color: #c62828;
+            border-bottom-color: #c62828;
+            font-weight: bold;
+        }
+
+        .region-content {
+            display: none;
+        }
+
+        .region-content.active {
+            display: block;
+        }
+
+        /* 文献分类 */
+        .category-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .category-section h2 {
+            color: #c62828;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .category-card {
+            background: #f8f9fa;
+            border-left: 4px solid #c62828;
+            padding: 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .category-card:hover {
+            background: #ffebee;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .category-title {
+            color: #c62828;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .category-count {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .category-items {
+            list-style: none;
+        }
+
+        .category-items li {
+            padding: 0.4rem 0;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .category-items li::before {
+            content: '•';
+            color: #c62828;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        /* 文献列表 */
+        .literature-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .lit-card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .lit-card:hover {
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transform: translateY(-3px);
+        }
+
+        .lit-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+
+        .lit-title {
+            color: #c62828;
+            font-size: 1.3rem;
+            font-weight: bold;
+            flex: 1;
+        }
+
+        .lit-type-badge {
+            background: #ffebee;
+            color: #c62828;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        .lit-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+            flex-wrap: wrap;
+        }
+
+        .lit-abstract {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .lit-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .lit-tag {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+        }
+
+        .footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .content-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar-nav {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">四川藏羌彝族灾害学史料</div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族分类</a></li>
+                <li><a href="../theme-classification.html">按主题分类</a></li>
+                <li><a href="../download-center.html">文献下载</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../ethnic-classification.html">按民族分类</a>
+            <span>></span>
+            <span>藏族文献</span>
+        </div>
+
+        <div class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">藏族灾害文学史料专题</h1>
+                <p class="hero-subtitle">探索雪域高原上千年传承的灾害叙事与文学表达</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">28</span>
+                        <span class="hero-stat-label">文献总数</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">12</span>
+                        <span class="hero-stat-label">专著数量</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">9</span>
+                        <span class="hero-stat-label">期刊论文</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">7</span>
+                        <span class="hero-stat-label">学位论文</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-layout">
+            <aside class="sidebar-nav">
+                <h3>目录导航</h3>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#intro" class="active">藏族概述</a></li>
+                    <li class="nav-item"><a href="#regions">地区分类</a></li>
+                    <li class="nav-item"><a href="#categories">文献分类</a></li>
+                    <li class="nav-item"><a href="#traditional">传统文学</a></li>
+                    <li class="nav-item"><a href="#modern">当代创作</a></li>
+                    <li class="nav-item"><a href="#research">研究成果</a></li>
+                </ul>
+            </aside>
+
+            <main class="main-content">
+                <!-- 藏族概述 -->
+                <section id="intro" class="intro-card">
+                    <h2>藏族灾害文学研究概述</h2>
+                    <div class="intro-content">
+                        <p>藏族是中国历史悠久的少数民族之一，主要分布在青藏高原，包括西藏自治区、青海、四川、甘肃和云南等省区。藏族文学源远流长，在漫长的历史发展过程中，形成了丰富的灾害叙事传统。</p>
+                        
+                        <p>藏族地区地处青藏高原，自然环境恶劣，地震、雪灾、泥石流、雪崩等自然灾害频发。这些灾害经历深刻影响了藏族人民的生活，并在文学中留下了丰富的印记。从古老的《格萨尔王传》到当代作家阿来的《云中记》，藏族文学中的灾害叙事跨越千年，展现了藏族人民与自然灾害抗争的历史和独特的灾害认知。</p>
+
+                        <p>本专题汇集了28篇与藏族灾害文学相关的重要文献，涵盖文学史料、作家作品研究、口传文学、民间传说等多个方面，为深入研究藏族灾害文学提供了系统性的资料基础。</p>
+                    </div>
+                </section>
+
+                <!-- 地区分类 -->
+                <section id="regions" class="region-section">
+                    <h2>藏族三大地区文献分布</h2>
+                    <div class="region-tabs">
+                        <button class="region-tab active" onclick="showRegion('weizang')">卫藏地区</button>
+                        <button class="region-tab" onclick="showRegion('khampa')">康巴地区</button>
+                        <button class="region-tab" onclick="showRegion('amdo')">安多地区</button>
+                    </div>
+
+                    <div id="weizang" class="region-content active">
+                        <p style="color: #666; margin-bottom: 1rem;">卫藏地区（西藏中部）文献涉及拉萨、日喀则、山南等地的灾害文学记载，包括地震、洪水等灾害的历史记录和文学表达。</p>
+                        <div class="literature-list">
+                            <div class="lit-card" onclick="location.href='../literature-detail.html?id=1'">
+                                <div class="lit-header">
+                                    <h3 class="lit-title">藏族文学史</h3>
+                                    <span class="lit-type-badge">书籍</span>
+                                </div>
+                                <div class="lit-meta">
+                                    <span>📝 中央民族学院藏族文学史编写组</span>
+                                    <span>📅 1985年</span>
+                                </div>
+                                <div class="lit-abstract">
+                                    系统梳理藏族文学发展历程，包含《格萨尔王传》等史诗中的灾害描写...
+                                </div>
+                                <div class="lit-tags">
+                                    <span class="lit-tag">文学史</span>
+                                    <span class="lit-tag">史料支撑</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="khampa" class="region-content">
+                        <p style="color: #666; margin-bottom: 1rem;">康巴地区（西藏东部、四川西部）文献重点关注甘孜、昌都等地的灾害文学，特别是汶川地震相关的文学创作。</p>
+                        <div class="literature-list">
+                            <div class="lit-card">
+                                <div class="lit-header">
+                                    <h3 class="lit-title">阿来小说中自然灾害书写研究</h3>
+                                    <span class="lit-type-badge">硕士论文</span>
+                                </div>
+                                <div class="lit-meta">
+                                    <span>📝 刘程源</span>
+                                    <span>🎓 西华大学</span>
+                                    <span>📅 2023年</span>
+                                </div>
+                                <div class="lit-abstract">
+                                    系统分析康巴藏族作家阿来作品中的地震、雪崩等灾害叙事...
+                                </div>
+                                <div class="lit-tags">
+                                    <span class="lit-tag">当代文学</span>
+                                    <span class="lit-tag">案例研究</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="amdo" class="region-content">
+                        <p style="color: #666; margin-bottom: 1rem;">安多地区（青海、甘肃南部）文献涉及青海湖、黄河源头等地的灾害记忆与文学传承。</p>
+                        <div class="literature-list">
+                            <p style="color: #999; padding: 2rem; text-align: center;">安多地区相关文献正在整理中...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 文献分类 -->
+                <section id="categories" class="category-section">
+                    <h2>藏族灾害文学类型分类</h2>
+                    <div class="category-grid">
+                        <div class="category-card">
+                            <div class="category-title">📖 传统史诗</div>
+                            <div class="category-count">5篇文献</div>
+                            <ul class="category-items">
+                                <li>《格萨尔王传》灾害叙事研究</li>
+                                <li>藏族英雄史诗中的自然灾害</li>
+                                <li>史诗中的灾害应对智慧</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <div class="category-title">🗣️ 口传文学</div>
+                            <div class="category-count">6篇文献</div>
+                            <ul class="category-items">
+                                <li>藏族民间灾害传说</li>
+                                <li>洪水神话与创世叙事</li>
+                                <li>灾害记忆的代际传承</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <div class="category-title">✍️ 当代小说</div>
+                            <div class="category-count">8篇文献</div>
+                            <ul class="category-items">
+                                <li>阿来《云中记》地震书写</li>
+                                <li>扎西达娃作品中的灾害意象</li>
+                                <li>当代藏族作家灾害叙事特征</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <div class="category-title">🎭 戏剧诗歌</div>
+                            <div class="category-count">4篇文献</div>
+                            <ul class="category-items">
+                                <li>藏戏中的灾害题材</li>
+                                <li>藏族诗歌的灾害书写</li>
+                                <li>宗教戏剧中的因果叙事</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <div class="category-title">📜 佛教文学</div>
+                            <div class="category-count">3篇文献</div>
+                            <ul class="category-items">
+                                <li>佛教经典中的灾害观</li>
+                                <li>因果报应与灾害叙事</li>
+                                <li>宗教仪式中的防灾祈福</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <div class="category-title">📚 研究专著</div>
+                            <div class="category-count">2篇文献</div>
+                            <ul class="category-items">
+                                <li>藏族文学史综述</li>
+                                <li>藏族灾害文化研究</li>
+                                <li>文学人类学视角分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 重点文献展示 -->
+                <section id="traditional" class="category-section">
+                    <h2>重点推荐文献</h2>
+                    <div class="literature-list">
+                        <div class="lit-card" onclick="location.href='../literature-detail.html?id=1'">
+                            <div class="lit-header">
+                                <h3 class="lit-title">藏族文学史</h3>
+                                <span class="lit-type-badge">书籍</span>
+                            </div>
+                            <div class="lit-meta">
+                                <span>📝 中央民族学院藏族文学史编写组</span>
+                                <span>🏢 四川民族出版社</span>
+                                <span>📅 1985年</span>
+                            </div>
+                            <div class="lit-abstract">
+                                本书系统梳理了藏族文学发展历程，包括古代文学、近代文学及现当代文学。书中涉及藏族传统灾害叙事，如《格萨尔王传》中的灾害描写、藏族民间传说中的自然灾害故事等，为研究藏族灾害文学提供了重要史料支撑。
+                            </div>
+                            <div class="lit-tags">
+                                <span class="lit-tag">文学史</span>
+                                <span class="lit-tag">史料支撑</span>
+                                <span class="lit-tag">重点文献</span>
+                            </div>
+                        </div>
+
+                        <div class="lit-card" onclick="location.href='../literature-detail.html?id=3'">
+                            <div class="lit-header">
+                                <h3 class="lit-title">阿来小说中自然灾害书写研究</h3>
+                                <span class="lit-type-badge">硕士论文</span>
+                            </div>
+                            <div class="lit-meta">
+                                <span>📝 刘程源</span>
+                                <span>🎓 西华大学</span>
+                                <span>📅 2023年</span>
+                            </div>
+                            <div class="lit-abstract">
+                                本文以藏族作家阿来的小说为研究对象，系统分析了其作品中的自然灾害书写特征。重点研究了《云中记》《空山》等作品中的地震、雪崩等灾害叙事，探讨了藏族文化视角下的灾害认知与文学表达，为藏族灾害文学研究提供了典型案例。
+                            </div>
+                            <div class="lit-tags">
+                                <span class="lit-tag">当代文学</span>
+                                <span class="lit-tag">案例研究</span>
+                                <span class="lit-tag">地震书写</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</p>
+            <p>课题负责人：龙静 | 四川大学</p>
+        </div>
+    </footer>
+
+    <script>
+        function showRegion(regionId) {
+            // 隐藏所有内容
+            document.querySelectorAll('.region-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.querySelectorAll('.region-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // 显示选中的内容
+            document.getElementById(regionId).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // 平滑滚动
+        document.querySelectorAll('.nav-item a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                    
+                    // 更新活动状态
+                    document.querySelectorAll('.nav-item a').forEach(a => a.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

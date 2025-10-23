@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文献详情 - 藏族文学史</title>
+    <!-- 引用共享样式 -->
+    <link rel="stylesheet" href="../css/main.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .breadcrumb {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .breadcrumb a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            margin: 0 0.5rem;
+            color: #999;
+        }
+
+        .detail-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        .main-content {
+            background: white;
+            border-radius: 10px;
+            padding: 2.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .literature-title {
+            color: #1e3c72;
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.4;
+        }
+
+        .meta-info {
+            background: #f8f9fa;
+            border-left: 4px solid #1e3c72;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 5px;
+        }
+
+        .meta-row {
+            display: flex;
+            margin-bottom: 0.8rem;
+            align-items: flex-start;
+        }
+
+        .meta-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-label {
+            font-weight: bold;
+            color: #555;
+            min-width: 100px;
+            flex-shrink: 0;
+        }
+
+        .meta-value {
+            color: #333;
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            color: #1e3c72;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .section-content {
+            color: #555;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+
+        .tag-ethnic {
+            background: #fff3e0;
+            color: #e65100;
+        }
+
+        .tag-type {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+
+        .tag-theme {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .tag-value {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .sidebar-card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .sidebar-card h3 {
+            color: #1e3c72;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .action-btn {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 0.8rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: #1e3c72;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2a5298;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e3c72;
+            border: 2px solid #1e3c72;
+        }
+
+        .btn-secondary:hover {
+            background: #f5f7fa;
+        }
+
+        .citation-box {
+            background: #f8f9fa;
+            border: 1px dashed #999;
+            padding: 1rem;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 1rem;
+            font-family: 'Courier New', monospace;
+        }
+
+        .copy-btn {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 0.4rem 1rem;
+            background: #1e3c72;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+
+        .copy-btn:hover {
+            background: #2a5298;
+        }
+
+        .research-stage {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .stage-item {
+            padding: 0.8rem;
+            background: #f5f7fa;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .stage-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: #1e3c72;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 20px;
+            margin-right: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .related-list {
+            list-style: none;
+        }
+
+        .related-item {
+            padding: 0.8rem;
+            border-bottom: 1px solid #e0e0e0;
+            transition: background 0.3s;
+        }
+
+        .related-item:hover {
+            background: #f8f9fa;
+        }
+
+        .related-item a {
+            color: #1e3c72;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .related-item a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .detail-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="literature-search.html">文献检索</a></li>
+                <li><a href="ethnic-classification.html">按民族分类</a></li>
+                <li><a href="theme-classification.html">按主题分类</a></li>
+                <li><a href="download-center.html" class="active">文献下载</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>></span>
+            <a href="literature-search.html">文献检索</a>
+            <span>></span>
+            <span>文献详情</span>
+        </div>
+
+        <div class="detail-container">
+            <div class="main-content">
+                <h1 class="literature-title">藏族文学史</h1>
+
+                <div class="meta-info">
+                    <div class="meta-row">
+                        <div class="meta-label">作者：</div>
+                        <div class="meta-value">中央民族学院藏族文学史编写组</div>
+                    </div>
+                    <div class="meta-row">
+                        <div class="meta-label">出版社：</div>
+                        <div class="meta-value">四川民族出版社</div>
+                    </div>
+                    <div class="meta-row">
+                        <div class="meta-label">出版年份：</div>
+                        <div class="meta-value">1985年</div>
+                    </div>
+                    <div class="meta-row">
+                        <div class="meta-label">ISBN：</div>
+                        <div class="meta-value">暂无</div>
+                    </div>
+                    <div class="meta-row">
+                        <div class="meta-label">文献类型：</div>
+                        <div class="meta-value">书籍</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">文献内容摘要</h2>
+                    <div class="section-content">
+                        <p>《藏族文学史》是一部系统性梳理藏族文学发展历程的重要著作，由中央民族学院（今中央民族大学）藏族文学史编写组集体编撰。全书分为古代文学、近代文学及现当代文学三大部分，详细记录了从吐蕃时期至20世纪80年代藏族文学的演变轨迹。</p>
+                        
+                        <p style="margin-top: 1rem;">本书在藏族灾害文学研究方面具有重要价值。书中涉及的灾害相关内容包括：藏族英雄史诗《格萨尔王传》中关于自然灾害的描写，如雪灾、旱灾等场景；藏族民间传说和神话中的洪水故事、地震传说；以及藏族佛教文学中关于因果报应与自然灾害的叙事。这些内容为理解藏族传统文化中的灾害认知提供了丰富的文学史料。</p>
+
+                        <p style="margin-top: 1rem;">此外，本书还涉及藏族民间口传文学中的灾害记忆传承，包括世代相传的灾害警示故事、防灾避灾的民间智慧等内容。这些史料对于研究藏族灾害文化的历史演变、灾害叙事的文学表达形式具有不可替代的参考价值。</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">研究价值</h2>
+                    <div class="section-content">
+                        <p><strong>史料支撑价值：</strong>本书为藏族灾害文学研究提供了系统性的历史文献基础，帮助研究者梳理藏族灾害叙事的谱系演变，是构建"四川藏羌彝族灾害文学集"的核心史料来源之一。</p>
+
+                        <p style="margin-top: 1rem;"><strong>理论参考价值：</strong>书中对藏族文学发展规律的总结，为从文学人类学视角分析藏族灾害叙事提供了理论框架，有助于理解藏族文学在不同历史时期对灾害的文学表达特征。</p>
+
+                        <p style="margin-top: 1rem;"><strong>田野调查指导：</strong>本书记载的藏族民间口传文学内容，为课题组开展藏族地区田野调查提供了方向指引，帮助识别具有研究价值的灾害文学活态传承案例。</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">标签分类</h2>
+                    <div class="tags-container">
+                        <span class="tag tag-ethnic">藏族</span>
+                        <span class="tag tag-type">书籍</span>
+                        <span class="tag tag-theme">文学史</span>
+                        <span class="tag tag-theme">史诗研究</span>
+                        <span class="tag tag-value">史料支撑</span>
+                        <span class="tag tag-value">理论参考</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="sidebar-card">
+                    <h3>文献操作</h3>
+                    <button class="action-btn btn-primary" onclick="downloadLiterature()">
+                        📥 下载文献
+                    </button>
+                    <button class="action-btn btn-secondary" onclick="copyReference()">
+                        📋 复制引用格式
+                    </button>
+                    <button class="action-btn btn-secondary" onclick="addToCollection()">
+                        ⭐ 加入收藏
+                    </button>
+                    <button class="action-btn btn-secondary" onclick="shareLiterature()">
+                        🔗 分享链接
+                    </button>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3>引用格式（GB/T 7714）</h3>
+                    <div class="citation-box" id="citationText">
+                        中央民族学院藏族文学史编写组. 藏族文学史[M]. 成都: 四川民族出版社, 1985.
+                    </div>
+                    <button class="copy-btn" onclick="copyCitation()">复制引用</button>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3>适用研究阶段</h3>
+                    <div class="research-stage">
+                        <div class="stage-item">
+                            <span class="stage-icon">✓</span>
+                            文献收集阶段：梳理灾害叙事谱系
+                        </div>
+                        <div class="stage-item">
+                            <span class="stage-icon">✓</span>
+                            田野调查阶段：寻找活态传承案例
+                        </div>
+                        <div class="stage-item">
+                            <span class="stage-icon">✓</span>
+                            数据分析阶段：构建文学集框架
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3>相关文献推荐</h3>
+                    <ul class="related-list">
+                        <li class="related-item">
+                            <a href="literature-detail.html?id=2">阿来小说中自然灾害书写研究</a>
+                        </li>
+                        <li class="related-item">
+                            <a href="literature-detail.html?id=3">格萨尔王传中的灾害叙事</a>
+                        </li>
+                        <li class="related-item">
+                            <a href="literature-detail.html?id=4">藏族民间传说研究</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>四川省藏羌彝地区灾语研录网</h3>
+                    <p>文学人类学视角下的灾害学史料整理与研究</p>
+                    <p>课题负责人：龙静 | 四川大学</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速导航</h4>
+                        <a href="pages/literature-search.html">文献检索</a>
+                        <a href="pages/ethnic-classification.html">民族分类</a>
+                        <a href="pages/genre-classification.html">体裁分类</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function downloadLiterature() {
+            alert('下载功能开发中，请联系管理员获取文献资源');
+        }
+
+        function copyReference() {
+            copyCitation();
+        }
+
+        function copyCitation() {
+            const citationText = document.getElementById('citationText').textContent;
+            navigator.clipboard.writeText(citationText).then(() => {
+                alert('引用格式已复制到剪贴板');
+            });
+        }
+
+        function addToCollection() {
+            alert('已加入收藏');
+        }
+
+        function shareLiterature() {
+            const url = window.location.href;
+            navigator.clipboard.writeText(url).then(() => {
+                alert('链接已复制到剪贴板');
+            });
+        }
+    </script>
+</body>
+</html>

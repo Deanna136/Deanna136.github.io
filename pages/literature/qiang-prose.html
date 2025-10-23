@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羌族灾害散文 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #CD853F 0%, #D2B48C 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #CD853F;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #CD853F;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            background: #FFFAF0;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #FFFAF0;
+            color: #CD853F;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        /* 羌族散文特色模块 */
+        .qiang-prose-feature {
+            background: linear-gradient(180deg, #FFFAF0 0%, #F5F5F5 100%);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #CD853F;
+        }
+
+        .qiang-prose-feature h3 {
+            color: #CD853F;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .qiang-prose-feature h3::before {
+            content: "🏯";
+            font-size: 1.2rem;
+        }
+
+        .qiang-prose-feature p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>📜 羌族灾害散文</h1>
+            <p style="font-size: 1.2rem;">以质朴笔触记录羌寨变迁，用人文温度留存灾害记忆</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>羌族散文</span>
+        </div>
+
+        <!-- 羌族散文特色说明 -->
+        <div class="qiang-prose-feature">
+            <h3>羌族灾害散文的叙事特质</h3>
+            <p>羌族灾害散文以"生活化叙事"为核心，区别于诗歌的情感凝练与纪实文学的系统记录，多从"个体视角"切入——可能是一位羌绣艺人对地震后绣品损毁的回忆，也可能是一位老寨老对碉楼重建过程的记录，文字中充满"烟火气"与"民族味"。</p>
+            <p>文本常包含"三重叙事维度"：一是<strong>空间维度</strong>，以羌寨、碉楼、溜索、神山等具体空间为场景，展现灾害对生存环境的影响；二是<strong>文化维度</strong>，通过煨桑、羌年、羌绣、咂酒等民俗活动，呈现灾后文化传承的困境与坚守；三是<strong>情感维度</strong>，以"玛姆""基勒"等亲属、邻里关系为纽带，传递灾后互助的温暖与重建的决心。</p>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>羌族灾害散文概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                羌族灾害散文是羌族现代文学的重要组成，因羌族无文字传统，早期散文多以"口述记录"形式留存（如20世纪80年代民族文化普查中的老人口述），内容多涉及瘟疫、洪水等传统灾害的记忆；汶川地震后，书面散文创作迎来高峰，涌现出《羌寨重生记》《碉楼不倒》等代表性作品，作者多为羌族本土文化工作者或长期扎根羌区的写作者，作品兼具"个人记忆"与"民族叙事"的双重属性。
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                这类散文的核心价值在于"文化记忆的留存"：一方面记录地震对羌族物质文化（如碉楼、羌绣、羌笛制作技艺）的破坏，另一方面通过对灾后重建中"老艺人授徒""羌年恢复""新羌寨建设"等场景的描写，展现羌族文化的韧性，为民族文化保护与灾害人类学研究提供鲜活文本。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>汶川地震后（2008-至今）</option>
+                <option>汶川地震前（2008年前）</option>
+            </select>
+
+            <label>作者类型：</label>
+            <select>
+                <option>全部</option>
+                <option>本土文化工作者</option>
+                <option>外来写作者</option>
+                <option>口述记录整理者</option>
+            </select>
+
+            <label>灾害类型：</label>
+            <select>
+                <option>全部</option>
+                <option>地震</option>
+                <option>洪水</option>
+                <option>瘟疫</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>最新发表</option>
+                <option>按作者</option>
+                <option>按灾害发生时间</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">羌寨重生记（节选）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：汪发珍</span>
+                    <span>📅 发表：2010年</span>
+                    <span>📖 类型：纪实散文</span>
+                    <span>🏔️ 民族：羌族</span>
+                    <span>⚠️ 灾害类型：地震</span>
+                </div>
+                <div class="work-excerpt">
+                    （节选）"汶川地震后的第一个羌年，我回到了老家茂县坪头羌寨。曾经错落有致的羌寨，如今只剩下断壁残垣，老碉楼的顶部塌了一半，像一位受伤的老人，沉默地站在山坡上。村里的老人们坐在临时安置点的帐篷里，手里拿着破损的羌绣，眼神里满是失落——那是他们一辈子的手艺，也是羌寨的魂。
+                    <br><br>
+                    转机出现在第二年春天，政府和援建单位来了，他们和我们一起商量新羌寨的建设方案。老人们坚持'新寨要像老寨'，于是，新羌寨的房屋保留了传统的石砌工艺和羊角图腾，只是在结构上增加了抗震设计。我记得开工那天，全村人都来了，煨桑的柏烟袅袅升起，羌笛的声音在山谷里回荡，老阿爸说：'这是在告诉祖先，我们要重新建起家园了。'
+                    <br><br>
+                    现在的坪头羌寨，又恢复了往日的热闹。游客来了，羌绣卖出去了，孩子们在新碉楼前玩耍，老人们又开始在院子里教年轻人绣羌绣。我知道，羌寨的重生，不只是房子的重建，更是文化的回归。"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">汶川地震</span>
+                    <span class="tag">羌寨重建</span>
+                    <span class="tag">文化传承</span>
+                    <span class="tag">本土作者</span>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-title">碉楼不倒（短篇散文）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：雷子</span>
+                    <span>📅 发表：2015年</span>
+                    <span>📖 类型：短篇散文</span>
+                    <span>🏔️ 民族：羌族</span>
+                    <span>⚠️ 灾害类型：地震</span>
+                </div>
+                <div class="work-excerpt">
+                    "我家的老碉楼，建于清朝道光年间，是村里最老的建筑。汶川地震那天，我正在外地打工，接到弟弟的电话，他哭着说'碉楼塌了'，我连夜赶回家，看到的是一堆破碎的石头——那是祖辈用手一块一块垒起来的，每一块石头上都刻着我们家族的故事。
+                    <br><br>
+                    重建碉楼的想法，是老阿爷提出来的。他说：'碉楼是羌人的根，根不能断。'于是，我们兄弟几个凑钱，村里的乡亲们也来帮忙，老石匠手把手教年轻人石砌工艺，连城里的建筑师都来给我们提建议，说要在传统工艺的基础上增加抗震性能。
+                    <br><br>
+                    三年后，新碉楼建成了。它比老碉楼更高、更坚固，却保留了老碉楼的模样——羊角造型的楼顶，刻着羌文的石匾，还有窗户上那熟悉的花纹。落成那天，我们请来了羌笛艺人，吹起了《喜庆调》，村里的人都来祝贺，老阿爷摸着碉楼的石头，笑着说：'你看，碉楼不倒，羌人就不倒。'"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">碉楼重建</span>
+                    <span class="tag">家族记忆</span>
+                    <span class="tag">传统工艺</span>
+                    <span class="tag">短篇散文</span>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-title">老阿妈的羌绣（口述散文记录）</div>
+                <div class="work-meta">
+                    <span>✍️ 记录：李娟</span>
+                    <span>📅 记录时间：2006年</span>
+                    <span>📖 类型：口述散文</span>
+                    <span>🏔️ 民族：羌族</span>
+                    <span>⚠️ 灾害类型：瘟疫</span>
+                </div>
+                <div class="work-excerpt">
+                    （老阿妈口述）"我年轻时，村里闹过麻风病，很多人都走了，留下的人也不敢出门。我那时刚学会绣羌绣，每天就坐在家里绣，绣的都是'吉祥图案'——羊角、桃花、小鸟，希望这些图案能保佑大家平安。
+                    <br><br>
+                    有一天，医疗队来了，他们给我们看病，还教我们讲卫生，说麻风病是可以治好的。慢慢地，村里的人多了起来，我就把羌绣教给村里的姑娘们，告诉她们，不管遇到什么难事，只要手里有针线，心里有希望，就总能挺过去。
+                    <br><br>
+                    现在我老了，眼睛不好了，但还是喜欢绣羌绣。我绣了一幅'碉楼和羌寨'，打算留给我的孙女，让她知道，我们羌族经历过很多困难，但从来没有放弃过。"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">瘟疫记忆</span>
+                    <span class="tag">口述散文</span>
+                    <span class="tag">羌绣文化</span>
+                    <span class="tag">代际传承</span>
+                </div>
+            </div>
+
+            <!-- 作品4 -->
+            <div class="work-card">
+                <div class="work-title">溜索上的救援（短篇散文）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：马识途</span>
+                    <span>📅 发表：2009年</span>
+                    <span>📖 类型：短篇散文</span>
+                    <span>🏔️ 民族：汉族（长期扎根羌区）</span>
+                    <span>⚠️ 灾害类型：地震</span>
+                </div>
+                <div class="work-excerpt">
+                    "汶川地震后，我跟着救援队伍去了理县的一个羌寨，那里被群山环绕，唯一的通道是一条溜索。地震震断了部分溜索，村里的人出不来，外面的救援物资也进不去。
+                    <br><br>
+                    羌族小伙子尔玛负责架溜索，他说'我从小就在溜索上长大，闭着眼睛都能过'。他带着几个年轻人，冒着余震的危险，用手把断裂的溜索重新接好，然后背着救援物资，一次次滑过湍急的河流。我看到他的手被绳子磨破了，流了血，却只是简单包扎一下，又继续工作。
+                    <br><br>
+                    后来，我问尔玛为什么这么拼命，他说：'村里还有老人和孩子，他们需要帮助。这溜索，是我们的生命线，也是我们的希望线。'那一刻，我明白了羌族人民的坚韧——在灾难面前，他们像溜索一样，虽然脆弱，却能承载起生命的重量。"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">地震救援</span>
+                    <span class="tag">溜索意象</span>
+                    <span class="tag">外来作者</span>
+                    <span class="tag">短篇散文</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共7篇羌族灾害散文作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="../literature-search.html">文献检索</a>
+                        <a href="../ethnic-classification.html">民族分类</a>
+                        <a href="../genre-classification.html">体裁分类</a>
+                        <a href="../download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藏族灾害小说 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #c62828 0%, #e53935 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #c62828;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #c62828;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #ffebee;
+            color: #c62828;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>🏔️ 藏族灾害小说</h1>
+            <p style="font-size: 1.2rem;">以小说形式记录雪域高原上的灾难与重生</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>藏族小说</span>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>藏族灾害小说概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                藏族灾害小说以藏族地区频发的地震、雪灾、泥石流等自然灾害为背景，通过文学叙事展现藏族人民在灾难面前的坚韧与勇气。代表作家如阿来的《云中记》，以汶川地震后藏族村寨的命运为主线，深刻探讨了生命、死亡、记忆与传承等主题。藏族灾害小说既继承了藏族文学的精神内核，又融入了现代文学的表现手法，成为当代少数民族文学的重要组成部分。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>当代（2000-至今）</option>
+                <option>现代（1949-1999）</option>
+                <option>近代及以前</option>
+            </select>
+
+            <label>作者：</label>
+            <select>
+                <option>全部</option>
+                <option>阿来</option>
+                <option>扎西达娃</option>
+                <option>其他作者</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>最新发表</option>
+                <option>按作者</option>
+                <option>按时间</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">云中记</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：阿来</span>
+                    <span>📅 发表：2019年</span>
+                    <span>📖 类型：长篇小说</span>
+                    <span>🏔️ 民族：藏族</span>
+                </div>
+                <div class="work-excerpt">
+                    《云中记》以汶川地震为背景，讲述藏族祭师阿巴返回即将消失的云中村，为逝者超度亡灵的故事。小说通过细腻的笔触，展现了藏族人民面对巨大灾难时的精神力量，探讨了生死、记忆、信仰与传承等深刻主题。作品融合藏族文化元素与现代文学手法，被誉为灾害文学的经典之作。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">地震题材</span>
+                    <span class="tag">汶川地震</span>
+                    <span class="tag">藏族文化</span>
+                    <span class="tag">茅盾文学奖</span>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-title">空山</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：阿来</span>
+                    <span>📅 发表：2005-2009年</span>
+                    <span>📖 类型：长篇小说（系列）</span>
+                    <span>🏔️ 民族：藏族</span>
+                </div>
+                <div class="work-excerpt">
+                    《空山》系列小说描绘了四川藏区机村在时代变迁中的命运，其中涉及雪灾、泥石流等自然灾害对村民生活的影响。作品通过多个独立又相互关联的故事，展现了藏族村寨在现代化进程中面临的挑战与坚守，以及人与自然的复杂关系。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">雪灾</span>
+                    <span class="tag">泥石流</span>
+                    <span class="tag">村落变迁</span>
+                    <span class="tag">系列小说</span>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-title">尘埃落定</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：阿来</span>
+                    <span>📅 发表：1998年</span>
+                    <span>📖 类型：长篇小说</span>
+                    <span>🏔️ 民族：藏族</span>
+                </div>
+                <div class="work-excerpt">
+                    虽非直接的灾害小说，但《尘埃落定》中涉及藏区土司时期的饥荒、瘟疫等灾害场景，反映了藏族社会在特殊历史时期面对灾难的态度。小说以独特的叙事视角，展现了藏族文化的深厚底蕴。该作品获第五届茅盾文学奖。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">历史题材</span>
+                    <span class="tag">饥荒</span>
+                    <span class="tag">土司制度</span>
+                    <span class="tag">茅盾文学奖</span>
+                </div>
+            </div>
+
+            <!-- 作品4示例 -->
+            <div class="work-card">
+                <div class="work-title">康巴的雪</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：示例作者</span>
+                    <span>📅 发表：2015年</span>
+                    <span>📖 类型：中篇小说</span>
+                    <span>🏔️ 民族：藏族</span>
+                </div>
+                <div class="work-excerpt">
+                    以康巴藏区的雪灾为背景，讲述牧民家庭在严酷自然环境中的生存与抗争。小说通过细致的环境描写和人物塑造，展现了藏族人民与恶劣自然条件搏斗的勇气和智慧。（示例作品）
+                </div>
+                <div class="work-tags">
+                    <span class="tag">雪灾</span>
+                    <span class="tag">康巴地区</span>
+                    <span class="tag">牧民生活</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共15篇藏族灾害小说作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="literature-search.html">文献检索</a>
+                        <a href="ethnic-classification.html">民族分类</a>
+                        <a href="theme-classification.html">主题分类</a>
+                        <a href="download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

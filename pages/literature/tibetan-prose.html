@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藏族灾害散文 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #0288d1 0%, #03a9f4 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #0288d1;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #0288d1;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            background: #e1f5fe;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        /* 散文特色模块：突出地域与文化关联 */
+        .prose-feature {
+            background: linear-gradient(180deg, #e1f5fe 0%, #f5f5f5 100%);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #0288d1;
+        }
+
+        .prose-feature h3 {
+            color: #0288d1;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .prose-feature h3::before {
+            content: "🏔️";
+            font-size: 1.2rem;
+        }
+
+        .prose-feature p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>📜 藏族灾害散文</h1>
+            <p style="font-size: 1.2rem;">以纪实笔触记录雪域灾难，用人文温度传递重生力量</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>藏族散文</span>
+        </div>
+
+        <!-- 散文特色说明模块 -->
+        <div class="prose-feature">
+            <h3>藏族灾害散文的文化特质</h3>
+            <p>藏族灾害散文区别于诗歌的凝练与史诗的宏大，以"纪实性+人文性"为核心特质：一方面扎根藏区地理空间（如卫藏农区、康巴牧区、安多草原），真实记录雪灾、地震、泥石流等灾害对生产生活的影响；另一方面融入藏族传统文化基因，将转经、煨桑、酥油灯等民俗场景与灾难叙事结合，既展现灾难的残酷，更传递"苦乐皆空、坚韧向善"的藏文化精神内核。</p>
+            <p>多数作品以"亲历者视角"创作，作者或为灾害幸存者，或为灾后重建参与者，文字中饱含对故土的眷恋、对生命的敬畏，成为研究藏区灾害史与民族文化记忆的重要文本。</p>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>藏族灾害散文概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                藏族灾害散文是藏族现代文学的重要组成部分，自20世纪80年代起逐步发展，在汶川地震（2008年）、玉树地震（2010年）后进入创作高峰。这类散文以"真实记录、人文关怀"为核心，既客观呈现灾害对藏区自然环境、社会结构的破坏，也细腻描写藏族人民在灾难中的互助行为、精神坚守与灾后重建历程。代表作家如阿来（《大地的阶梯》中灾害相关章节）、降边嘉措（《雪域高原的记忆》）、马丽华（《藏北游历》灾害纪实）等，作品兼具文学性与史料价值，成为连接藏区灾害史、民族文化与当代社会的重要纽带。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>当代（2000-至今）</option>
+                <option>现代（1949-1999）</option>
+                <option>近代及以前</option>
+            </select>
+
+            <label>作者：</label>
+            <select>
+                <option>全部</option>
+                <option>阿来</option>
+                <option>降边嘉措</option>
+                <option>马丽华</option>
+                <option>其他作者</option>
+            </select>
+
+            <label>灾害类型：</label>
+            <select>
+                <option>全部</option>
+                <option>地震</option>
+                <option>雪灾</option>
+                <option>泥石流</option>
+                <option>干旱</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>最新发表</option>
+                <option>按作者</option>
+                <option>按灾害发生时间</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">大地的阶梯（节选·雪灾纪实）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：阿来</span>
+                    <span>📅 发表：2001年</span>
+                    <span>📖 载体：散文集</span>
+                    <span>🏔️ 民族：藏族</span>
+                    <span>⚠️ 灾害类型：雪灾</span>
+                </div>
+                <div class="work-excerpt">
+                    节选内容聚焦川西藏区（康巴腹地）冬季特大雪灾："牦牛在齐腰深的雪地里挣扎，蹄子深陷雪中，每走一步都要甩动一下沉重的身躯。牧人扎西把最后一把青稞粉撒给仅剩的几头母牦牛，自己裹着破旧的藏袍坐在帐篷门口，望着远处被雪覆盖的神山，嘴里默念着六字真言。"作者以细腻的环境描写与人物动作刻画，展现雪灾对牧区生产的毁灭性打击，同时通过"扎西冒险翻越雪山寻找救援"的情节，凸显藏族牧人在灾难中的坚韧与互助精神。文中穿插对藏历"雪灾预警"民俗的介绍，为灾害叙事增添文化厚度。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">康巴牧区</span>
+                    <span class="tag">雪灾纪实</span>
+                    <span class="tag">牧人生活</span>
+                    <span class="tag">民俗融合</span>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-title">雪域高原的记忆（第三章·玉树地震）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：降边嘉措</span>
+                    <span>📅 发表：2012年</span>
+                    <span>📖 载体：长篇散文</span>
+                    <span>🏔️ 民族：藏族</span>
+                    <span>⚠️ 灾害类型：地震</span>
+                </div>
+                <div class="work-excerpt">
+                    作者以亲历者视角记录2010年玉树地震："4月14日清晨，我正在结古镇的藏式民居里整理藏族民间故事手稿，突然一阵剧烈摇晃，房梁上的经幡碎片与灰尘一起落下。跑出屋外时，曾经熟悉的街道已变成一片废墟，远处的结古寺金顶倾斜，传来断断续续的诵经声与哭声。"文中详细描写灾后72小时的救援场景：藏族僧人徒手挖掘废墟救人、志愿者与当地牧民共用酥油茶与糌粑、临时安置点的经幡方阵等，既记录灾难的悲痛，更凸显"多民族共抗灾难"的温暖主题。文末对玉树新城区重建的描写，传递出"灾难终将过去，家园终将重生"的信念。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">玉树地震</span>
+                    <span class="tag">亲历纪实</span>
+                    <span class="tag">多民族互助</span>
+                    <span class="tag">灾后重建</span>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-title">藏北游历（节选·干旱与草原）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：马丽华</span>
+                    <span>📅 发表：1998年</span>
+                    <span>📖 载体：纪实散文</span>
+                    <span>🏔️ 民族：汉族（长期扎根藏区）</span>
+                    <span>⚠️ 灾害类型：干旱</span>
+                </div>
+                <div class="work-excerpt">
+                    节选记录藏北安多草原罕见干旱："连续六个月没有降雨，曾经碧绿的草原变成了黄褐色，小河断流，湖泊水位下降，露出大片龟裂的湖底。牧民卓玛家的羊群从三百多只减少到不足五十只，她每天要骑着马走二十多里路，才能找到一处有水的泉眼。"作者以人类学田野调查的严谨与文学散文的细腻，既记录干旱对草原生态的破坏，也描写藏族牧民应对干旱的传统智慧——如"转湖祈雨""迁徙至夏季牧场"等，同时反思现代气候变化对传统游牧生活的冲击。文中对安多藏族"敬畏自然、适应自然"生存哲学的描写，为当代灾害应对提供文化启示。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">安多草原</span>
+                    <span class="tag">干旱纪实</span>
+                    <span class="tag">生态反思</span>
+                    <span class="tag">游牧文化</span>
+                </div>
+            </div>
+
+            <!-- 作品4 -->
+            <div class="work-card">
+                <div class="work-title">泥石流过后的村庄</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：丹增次仁</span>
+                    <span>📅 发表：2018年</span>
+                    <span>📖 载体：短篇散文</span>
+                    <span>🏔️ 民族：藏族</span>
+                    <span>⚠️ 灾害类型：泥石流</span>
+                </div>
+                <div class="work-excerpt">
+                    作品聚焦川西藏区（丹巴县）某藏族村庄的泥石流灾害："凌晨三点，我被一阵轰鸣声惊醒，跑出家门时，看到黑色的泥浆裹挟着石块从山上涌下，瞬间吞噬了村头的几座藏房。父亲拉着我爬上村后的山坡，我们看着世代居住的村庄在泥浆中消失，却无能为力。"灾后重建部分，作者描写村民在政府与志愿者帮助下，用传统"石砌藏房"工艺重建家园的过程："老木匠次仁带着年轻人凿石头、砌墙体，每一块石头都要经过祈福，每一间房屋都保留着藏式窗棂与经堂的设计——我们失去了旧家园，但不能失去藏族的根。"文章以"村庄新貌"结尾，展现灾后文化传承与生活重建的双重成果。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">丹巴泥石流</span>
+                    <span class="tag">村庄重建</span>
+                    <span class="tag">传统工艺</span>
+                    <span class="tag">文化传承</span>
+                </div>
+            </div>
+
+            <!-- 作品5 -->
+            <div class="work-card">
+                <div class="work-title">酥油灯下的重建日记</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：央金卓玛</span>
+                    <span>📅 发表：2015年</span>
+                    <span>📖 载体：日记体散文</span>
+                    <span>🏔️ 民族：藏族</span>
+                    <span>⚠️ 灾害类型：地震</span>
+                </div>
+                <div class="work-excerpt">
+                    以日记体形式记录汶川地震后阿坝州藏区某村的重建历程，节选7月15日条目："今天村里来了援建的工程师，他们和老人们一起讨论房屋选址——老人们说要避开神山脚下，工程师说要选在地势高的地方。最后达成一致：新村庄建在离旧村一公里的平缓地带，保留原来的经幡柱与煨桑台。晚上，我在临时帐篷里点起酥油灯，记录下今天的进展，灯芯跳动的样子，像极了我们心中不灭的希望。"全文以"日常叙事"为主，通过"讨论选址""搭建帐篷""分发物资""节日庆祝"等细节，展现灾后重建中的文化协商与生活回归，文字质朴温暖，充满人文关怀。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">汶川地震</span>
+                    <span class="tag">日记体</span>
+                    <span class="tag">重建日常</span>
+                    <span class="tag">人文关怀</span>
+                </div>
+            </div>
+
+            <!-- 作品6 -->
+            <div class="work-card">
+                <div class="work-title">草原上的抗灾记忆</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：索朗旺堆</span>
+                    <span>📅 发表：2005年</span>
+                    <span>📖 载体：短篇散文</span>
+                    <span>🏔️ 民族：藏族</span>
+                    <span>⚠️ 灾害类型：雪灾</span>
+                </div>
+                <div class="work-excerpt">
+                    回忆1995年藏北那曲特大雪灾："那年冬天雪下了整整一个月，草原被雪覆盖，牧民们无法放牧，只能宰杀瘦弱的牲畜充饥。我的爷爷是村里的老支书，他带着男人们组成抗灾队，每天冒着零下三十度的严寒，到几十里外的公路边等待救援物资；奶奶则带着妇女们在帐篷里熬煮酥油茶，分给受灾的老人和孩子。"文中特别描写"草原互助"传统："邻近的蒙古部落听说我们受灾，骑着马带着干粮赶来支援——虽然语言不同，但一个微笑、一杯酥油茶，就能让我们感受到一家人的温暖。"文章结尾，作者回到如今的草原，看着新建的抗灾保暖棚与饲草储备站，感慨"传统互助精神与现代抗灾技术结合，草原再也不怕大雪了"。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">那曲雪灾</span>
+                    <span class="tag">草原互助</span>
+                    <span class="tag">代际记忆</span>
+                    <span class="tag">抗灾技术</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共9篇藏族灾害散文作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="../literature-search.html">文献检索</a>
+                        <a href="../ethnic-classification.html">民族分类</a>
+                        <a href="../genre-classification.html">体裁分类</a>
+                        <a href="../download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

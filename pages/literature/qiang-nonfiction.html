@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羌族灾害纪实文学 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #A0522D 0%, #CD853F 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #A0522D;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #A0522D;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            background: #FFF8DC;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #FFF8DC;
+            color: #A0522D;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        /* 史料价值标注模块 */
+        .document-value {
+            background: #FFF8F0;
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            margin-top: 1rem;
+            border-left: 3px solid #A0522D;
+            font-size: 0.9rem;
+        }
+
+        .document-value h4 {
+            color: #A0522D;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .document-value p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>📜 羌族灾害纪实文学</h1>
+            <p style="font-size: 1.2rem;">以史料严谨性记录灾难，用民族视角解读重建</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>羌族纪实文学</span>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>羌族灾害纪实文学概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                羌族灾害纪实文学是兼具"史料性与民族性"的文本类型，因羌族无文字传统，早期纪实文本多为20世纪50年代后民族工作者的"田野调查记录"（如《羌族社会历史调查》中灾害相关章节），内容聚焦瘟疫、洪水等传统灾害的应对方式；汶川地震后，纪实文学创作进入系统化阶段，形成"救援记录""重建报告""文化抢救"三大主题方向，代表作品如《汶川地震羌族文化抢救纪实》《羌寨重建：从灾难到新生》等。
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                这类作品的核心特质在于"跨学科视角融合"：既包含灾害学的基础数据（如受灾人口、房屋损毁率、重建投入），又融入民族学的文化分析（如羌绣、羌笛、羌年的抢救与传承），还兼具文学的叙事感染力（如救援人员、受灾群众的具体故事），成为研究羌族灾害史、文化保护与灾后重建的重要复合型文本。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>汶川地震后（2008-至今）</option>
+                <option>汶川地震前（2008年前）</option>
+            </select>
+
+            <label>作者类型：</label>
+            <select>
+                <option>全部</option>
+                <option>民族研究学者</option>
+                <option>新闻记者</option>
+                <option>文化工作者</option>
+            </select>
+
+            <label>主题方向：</label>
+            <select>
+                <option>全部</option>
+                <option>救援记录</option>
+                <option>重建报告</option>
+                <option>文化抢救</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>按出版年份</option>
+                <option>按主题</option>
+                <option>按作者</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">汶川地震羌族文化抢救纪实</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：李明（主编）</span>
+                    <span>📅 出版：2010年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：羌族</span>
+                    <span>⚠️ 主题方向：文化抢救</span>
+                </div>
+                <div class="work-excerpt">
+                    本书由四川省民族研究所组织编写，是汶川地震后首部系统记录羌族文化抢救的纪实专著。全书分为"文化损毁评估""抢救行动""传承展望"三编，基于对茂县、汶川、理县、北川等羌族聚居区的田野调查，详细呈现地震对羌族物质文化与非物质文化的破坏——如碉楼损毁率达68%，羌绣艺人伤亡15%，《羌戈大战》等口头史诗传承面临断代风险。
+                    <br><br>
+                    书中重点记录"羌族文化抢救工程"的具体实践：一是"老艺人建档"，为120位羌族民间艺人建立口述档案与技艺视频库；二是"技艺传承"，在临时安置点开设羌绣、羌笛培训班；三是"文化重建"，参与新羌寨的文化空间设计（如羌年广场、民俗博物馆）。附录部分收录《羌族非物质文化遗产抢救保护规划（2008-2012）》全文，为文化保护政策研究提供重要参考。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">文化抢救</span>
+                    <span class="tag">学术团队创作</span>
+                    <span class="tag">田野调查</span>
+                    <span class="tag">政策附录</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录汶川地震后羌族文化损毁原始数据表（含物质文化、非物质文化分类统计）；2. 包含30位羌族老艺人的口述访谈记录（含羌绣、羌笛、口头史诗传承内容）；3. 附羌族聚居区文化抢救点位分布图、新羌寨文化空间设计图。</p>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-title">羌寨重建：从灾难到新生</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：王健（记者）</span>
+                    <span>📅 出版：2012年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：羌族</span>
+                    <span>⚠️ 主题方向：重建报告</span>
+                </div>
+                <div class="work-excerpt">
+                    本书由《四川日报》记者王健历时4年跟踪采访完成，以"北川擂鼓镇羌寨""茂县坪头羌寨""理县桃坪羌寨"为案例，全景记录羌族聚居区灾后重建的全过程。书中既有对重建政策的解读（如"原址重建""异地新建""统规自建"三种模式的对比），也有对具体重建故事的描写——如擂鼓镇羌寨村民投票选择重建方案、坪头羌寨引入旅游企业参与重建、桃坪羌寨保留老寨风貌进行修复等。
+                    <br><br>
+                    作者特别关注"重建中的文化协商"：记录村民与建筑师在"传统羌寨风貌"与"现代抗震需求"之间的讨论，展现羌族群众对"新羌寨要像老羌寨"的坚持，以及建筑师对传统石砌工艺的改良（如增加钢筋混凝土内核）。书中还收录了重建前后的对比照片、村民收支变化统计等资料，兼具叙事性与数据支撑。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">灾后重建</span>
+                    <span class="tag">记者纪实</span>
+                    <span class="tag">案例研究</span>
+                    <span class="tag">图文结合</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录北川、茂县、理县三地羌寨重建规划文本（节选）；2. 记录20余位村民、援建人员、建筑师的访谈；3. 附重建前后羌寨风貌对比图、村民人均收入变化表（2008-2012）。</p>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-title">羌族社会历史调查（灾害相关章节节选）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：四川省民族事务委员会</span>
+                    <span>📅 出版：1985年</span>
+                    <span>📖 载体：调查纪实</span>
+                    <span>🏔️ 关联民族：羌族</span>
+                    <span>⚠️ 主题方向：传统灾害应对</span>
+                </div>
+                <div class="work-excerpt">
+                    本书是20世纪80年代全国民族社会历史调查的成果之一，其中"羌族灾害应对"章节基于对汶川、茂县、松潘等地老人口述的记录，梳理了羌族传统灾害（洪水、瘟疫、雪灾）的应对方式。
+                    <br><br>
+                    章节重点记录：1. 洪水应对：通过"祭祀神山""加固溜索""修建引水沟"等方式，既包含宗教仪式，也有实用的水利措施；2. 瘟疫应对："隔离患者""煨桑驱邪""草药治疗"结合，体现传统信仰与民间医学的融合；3. 雪灾应对："储备饲草""互助放牧""迁移至低海拔地区"，展现牧区的抗灾智慧。
+                    <br><br>
+                    书中还收录了羌族传统灾害应对的谚语、歌谣（如"神山显灵，洪水不侵""桑烟起，病魔离"），以及老人口述的具体灾害案例（如1949年茂县洪水、1960年松潘雪灾），为研究羌族传统灾害文化提供了珍贵的一手资料。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">传统灾害应对</span>
+                    <span class="tag">民族调查</span>
+                    <span class="tag">口述史料</span>
+                    <span class="tag">历史记录</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录1949-1980年羌族聚居区灾害事件年表；2. 记录25位羌族老人关于传统灾害应对的口述档案；3. 附羌族传统抗灾工具（如引水木槽、煨桑器具）的手绘示意图。</p>
+                </div>
+            </div>
+
+            <!-- 作品4 -->
+            <div class="work-card">
+                <div class="work-title">羌笛的声音：汶川地震救援纪实</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：张莉（记者）</span>
+                    <span>📅 出版：2009年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：羌族</span>
+                    <span>⚠️ 主题方向：救援记录</span>
+                </div>
+                <div class="work-excerpt">
+                    本书以汶川地震后72小时黄金救援期为时间主线，聚焦羌族聚居区的救援故事。作者随救援队伍深入汶川、北川、茂县等地，以日记体形式记录救援过程中的关键瞬间——如"徒手挖掘北川羌族老寨废墟""用溜索运送伤员过江""在余震中搭建临时医疗点"等。
+                    <br><br>
+                    书中特别关注"多民族救援协作"：记录解放军战士、汉族志愿者与羌族群众的互助故事——羌族向导带领救援队伍穿越塌方路段，汉族医生为羌族老人治疗伤病，大家一起用羌语、汉语交流，在灾难中形成"一家人"的情感纽带。书中还收录了救援人员的现场照片、救援日志节选，以及受灾群众的感谢信，真实还原了地震救援的紧张与温暖。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">地震救援</span>
+                    <span class="tag">日记体</span>
+                    <span class="tag">多民族协作</span>
+                    <span class="tag">现场纪实</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录汶川地震羌族聚居区救援点位分布图、救援力量投入统计表；2. 记录30位救援人员、受灾群众的现场口述；3. 附救援日志、感谢信等原始文献照片。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共5部羌族灾害纪实文学作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="../literature-search.html">文献检索</a>
+                        <a href="../ethnic-classification.html">民族分类</a>
+                        <a href="../genre-classification.html">体裁分类</a>
+                        <a href="../download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

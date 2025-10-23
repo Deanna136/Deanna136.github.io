@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藏族灾害小说 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #c62828 0%, #e53935 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #c62828;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #c62828;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #ffebee;
+            color: #c62828;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>🏔️ 藏族其他体裁</h1>
+            <p style="font-size: 1.2rem; ">以独特的形式记录了藏区灾害史与民族应对智慧。</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>藏族其他体裁</span>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>藏族灾害其他体裁概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                这类文本具有三大特点：一是<strong>口头性</strong>，多数民间故事、谚语通过口口相传留存，是藏族集体记忆的重要载体；二是<strong>实用性</strong>，部分文本（如灾害应对谚语、老人口述）包含具体的抗灾经验，具有现实指导意义；三是<strong>文化性</strong>，文本中融入大量藏族民俗、信仰元素，是研究藏区灾害文化的重要材料。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>当代（2000-至今）</option>
+                <option>现代（1949-1999）</option>
+                <option>近代及以前</option>
+            </select>
+
+            <label>作者：</label>
+            <select>
+                <option>全部</option>
+                <option>阿来</option>
+                <option>扎西达娃</option>
+                <option>其他作者</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>最新发表</option>
+                <option>按作者</option>
+                <option>按时间</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">洪水潮天（甘孜藏区变体）</div>
+                <div class="work-meta">
+                    <span>📝 类型：民间故事</span>
+                    <span>🌍 流传区域：四川甘孜州</span>
+                    <span>📅 记录时间：2005年</span>
+                    <span>⚠️ 灾害类型：洪水</span>
+                </div>
+                <div class="work-excerpt">
+                    故事讲述远古时期，藏区因人类不敬神山、滥砍树木，引发天神愤怒，降下七天七夜的暴雨，洪水淹没大地。年轻的藏族小伙"达瓦"在梦中得到神山指引，带着母亲和一袋青稞种子，躲进自家的经堂阁楼。洪水退去后，大地一片荒芜，达瓦按照神山的嘱咐，将青稞种子撒向土地，又带领幸存的人们重建家园，教导大家敬畏自然、爱护神山。故事结尾，达瓦成为藏区第一位"生态守护者"，他的后代至今仍在传承"保护神山、防治洪水"的祖训。
+                    <br><br>
+                    该变体与西藏卫藏地区的《洪水潮天》相比，更强调"人类活动与灾害的关联"，反映甘孜藏区农耕与游牧结合的生产方式对灾害叙事的影响。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">洪水神话</span>
+                    <span class="tag">生态伦理</span>
+                    <span class="tag">甘孜变体</span>
+                    <span class="tag">口头传承</span>
+                </div>
+            </div>
+
+
+            <div class="work-card">
+                <div class="work-title">藏族灾害应对谚语集（节选）</div>
+                <div class="work-meta">
+                    <span>📝 类型：谚语格言</span>
+                    <span>🌍 收集区域：西藏那曲、四川阿坝</span>
+                    <span>📅 整理出版：2018年</span>
+                    <span>📖 载体：《藏族民间谚语集成》</span>
+                </div>
+                <div class="work-excerpt">
+                    本书由西藏民间文艺家协会整理，收录藏区各地与灾害相关的谚语120余条，按"灾害预警""抗灾方法""灾后重建"分类，节选部分如下：
+                    <br><br>
+                    1. 灾害预警类："雪灾前，鸟雀低飞躲岩洞；地震前，牛羊焦躁出圈栏"（那曲牧区谚语，通过动物行为预警灾害）；"夏季云如黑帐篷，当心山洪毁村庄"（阿坝农区谚语，通过天象预警洪水）。
+                    <br><br>
+                    2. 抗灾方法类："雪灾来了不慌神，先保老人和幼畜"（那曲谚语，体现牧区抗灾优先级）；"泥石流过后先清沟，再修房屋保安全"（甘孜州谚语，总结灾后重建步骤）。
+                    <br><br>
+                    3. 生态警示类："砍光神山的树，早晚要遭洪水苦"（林芝谚语，警示人类活动与灾害的关联）；"保护草原如保护眼睛，草原不枯就不怕雪灾"（青海果洛谚语，强调生态保护的重要性）。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">灾害预警</span>
+                    <span class="tag">抗灾经验</span>
+                    <span class="tag">生态警示</span>
+                    <span class="tag">民间智慧</span>
+                </div>
+            </div>
+
+            <!-- 口述访谈示例 -->
+            <div class="work-card">
+                <div class="work-title">老牧民次仁的雪灾记忆（访谈录）</div>
+                <div class="work-meta">
+                    <span>📝 类型：口述访谈</span>
+                    <span>👤 受访者：次仁（那曲老牧民，1948年生）</span>
+                    <span>📅 访谈时间：2019年</span>
+                    <span>⚠️ 关联灾害：1995年那曲雪灾</span>
+                </div>
+                <div class="work-excerpt">
+                    （访谈节选）"1995年的雪太大了，从藏历十一月开始下，一直下到第二年二月。草原上的雪有一米多深，牦牛踩进去就看不见身子了。我家当时有三百多只羊，最后活下来的只有五十多只。刚开始我们还能煮酥油茶喝，后来青稞粉吃完了，就只能煮雪水，掺一点干肉。"
+                    <br><br>
+                    "那时候没有手机，也没有公路，我们只能让村里的年轻人骑着马，冒着风雪去几十里外的乡政府报信。等救援物资到的时候，村里已经有几户人家的牛羊全死了。不过我们藏族人不怕困难，乡政府送来青稞和饲草后，我们互相帮忙——你帮我喂牛，我帮你扫雪，慢慢就挺过来了。现在好了，政府给我们建了抗灾保暖棚，还发了饲草储备，再也不怕大雪了。"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">那曲雪灾</span>
+                    <span class="tag">牧民访谈</span>
+                    <span class="tag">抗灾记忆</span>
+                    <span class="tag">社会互助</span>
+                </div>
+            </div>
+
+            <!-- 个人回忆录示例 -->
+            <div class="work-card">
+                <div class="work-title">我的抗震岁月：一名藏区干部的重建日记（节选）</div>
+                <div class="work-meta">
+                    <span>📝 类型：个人回忆录</span>
+                    <span>✍️ 作者：洛桑（原阿坝州马尔康县干部）</span>
+                    <span>📅 出版：2019年</span>
+                    <span>⚠️ 关联灾害：汶川地震</span>
+                </div>
+                <div class="work-excerpt">
+                    （节选2008年5月16日）"今天早上五点就起床了，带着县里的救援队伍去马尔康县的藏寨——昨天接到消息，那里有几户人家的藏房塌了，还有人被埋在下面。藏族老乡们很勇敢，男人们都来帮忙挖废墟，女人们则在临时安置点煮酥油茶。有个叫卓玛的大姐，自己家的房子塌了，还坚持给我们送热茶，说'你们是来帮我们的，不能让你们冻着'。"
+                    <br><br>
+                    "下午的时候，州里的医疗队来了，给受伤的老乡看病。我和同事们一起统计受灾人数，登记损失——很多老乡家里的青稞、酥油都埋在废墟里了，看着很心疼。不过大家都没有哭，反而安慰我说'只要人还在，房子可以再建，青稞可以再种'。这种坚韧的精神，让我很受感动。"
+                </div>
+                <div class="work-tags">
+                    <span class="tag">汶川地震</span>
+                    <span class="tag">干部视角</span>
+                    <span class="tag">灾后救援</span>
+                    <span class="tag">藏区重建</span>
+                </div>
+            </div>
+
+            <!-- 民间故事内容（默认隐藏） -->
+            <div id="folk-story" class="genre-content">
+                <div class="work-card">
+                    <div class="work-title">洪水潮天（甘孜藏区变体）</div>
+                    <div class="work-meta">
+                        <span>📝 类型：民间故事</span>
+                        <span>🌍 流传区域：四川甘孜州</span>
+                        <span>📅 记录时间：2005年</span>
+                        <span>⚠️ 灾害类型：洪水</span>
+                    </div>
+                    <div class="work-excerpt">
+                        故事讲述远古时期，藏区因人类不敬神山、滥砍树木，引发天神愤怒，降下七天七夜的暴雨，洪水淹没大地。年轻的藏族小伙"达瓦"在梦中得到神山指引，带着母亲和一袋青稞种子，躲进自家的经堂阁楼。洪水退去后，大地一片荒芜，达瓦按照神山的嘱咐，将青稞种子撒向土地，又带领幸存的人们重建家园，教导大家敬畏自然、爱护神山。故事结尾，达瓦成为藏区第一位"生态守护者"，他的后代至今仍在传承"保护神山、防治洪水"的祖训。
+                        <br><br>
+                        该变体与西藏卫藏地区的《洪水潮天》相比，更强调"人类活动与灾害的关联"，反映甘孜藏区农耕与游牧结合的生产方式对灾害叙事的影响。
+                    </div>
+                    <div class="work-tags">
+                        <span class="tag">洪水神话</span>
+                        <span class="tag">生态伦理</span>
+                        <span class="tag">甘孜变体</span>
+                        <span class="tag">口头传承</span>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-title">青稞种子的来历（阿坝藏区故事）</div>
+                    <div class="work-meta">
+                        <span>📝 类型：民间故事</span>
+                        <span>🌍 流传区域：四川阿坝州</span>
+                        <span>📅 记录时间：2010年</span>
+                        <span>⚠️ 灾害类型：干旱</span>
+                    </div>
+                    <div class="work-excerpt">
+                        故事讲述远古时期，阿坝藏区遭遇连续三年干旱，土地干裂，青稞颗粒无收，人们只能以野果、草根为生。藏族姑娘"卓玛"看到乡亲们受苦，决定去寻找传说中能带来雨水的"青稞神种"。她翻越九座神山，渡过九条大河，终于在雪山之巅的神洞里找到了青稞神种，但守护神种的老神仙告诉她："神种需要用你的眼泪浇灌，才能在干旱的土地上生长。"卓玛毫不犹豫地流下眼泪，浇灌神种，然后带着发芽的青稞苗回到家乡。她将青稞苗分给乡亲们种植，又带领大家祈祷神山，终于迎来了雨水，藏区重新恢复生机。
+                        <br><br>
+                        故事既解释了青稞在藏区农业中的重要地位，也传递了"坚韧不拔、无私奉献"的精神，是阿坝藏区应对干旱灾害的文化记忆载体。
+                    </div>
+                    <div class="work-tags">
+                        <span class="tag">干旱传说</span>
+                        <span class="tag">青稞文化</span>
+                        <span class="tag">阿坝流传</span>
+                        <span class="tag">女性英雄</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共15篇藏族灾害其他体裁作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="literature-search.html">文献检索</a>
+                        <a href="ethnic-classification.html">民族分类</a>
+                        <a href="theme-classification.html">主题分类</a>
+                        <a href="download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

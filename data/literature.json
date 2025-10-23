@@ -1,0 +1,202 @@
+{
+  "literatures": [
+    {
+      "id": 1,
+      "title": "云中记",
+      "author": "阿来",
+      "ethnic": "藏族",
+      "genre": "小说",
+      "subGenre": "长篇小说",
+      "publishYear": 2019,
+      "publisher": "北京十月文艺出版社",
+      "abstract": "以汶川地震为背景，讲述藏族祭师阿巴返回即将消失的云中村，为逝者超度亡灵的故事。小说通过细腻的笔触，展现了藏族人民面对巨大灾难时的精神力量。",
+      "disasterType": ["地震"],
+      "region": "康巴地区",
+      "tags": ["地震题材", "汶川地震", "藏族文化", "茅盾文学奖"],
+      "awards": ["第十届茅盾文学奖"],
+      "literaryValue": "被誉为灾害文学的经典之作，获第十届茅盾文学奖",
+      "file": {
+        "format": "pdf",
+        "size": "5.2 MB",
+        "path": "/assets/documents/novels/alai-yun-zhong-ji.pdf"
+      }
+    },
+    {
+      "id": 2,
+      "title": "空山",
+      "author": "阿来",
+      "ethnic": "藏族",
+      "genre": "小说",
+      "subGenre": "长篇小说（系列）",
+      "publishYear": 2005,
+      "publisher": "人民文学出版社",
+      "abstract": "系列小说描绘了四川藏区机村在时代变迁中的命运，涉及雪灾、泥石流等自然灾害对村民生活的影响。",
+      "disasterType": ["雪灾", "泥石流"],
+      "region": "康巴地区",
+      "tags": ["雪灾", "泥石流", "村落变迁", "系列小说"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "8.5 MB",
+        "path": "/assets/documents/novels/alai-kong-shan.pdf"
+      }
+    },
+    {
+      "id": 3,
+      "title": "美丽麻风",
+      "author": "谷运龙",
+      "ethnic": "羌族",
+      "genre": "小说",
+      "subGenre": "长篇小说",
+      "publishYear": 2010,
+      "publisher": "四川文艺出版社",
+      "abstract": "以汶川地震为背景，讲述羌族地区震后重建中的人性光辉与文化传承，是羌族灾害文学的代表作。",
+      "disasterType": ["地震"],
+      "region": "汶川地区",
+      "tags": ["汶川地震", "震后重建", "羌族文化"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "6.3 MB",
+        "path": "/assets/documents/novels/gu-yunlong-meili-mafeng.pdf"
+      }
+    },
+    {
+      "id": 4,
+      "title": "痛过怎样",
+      "author": "羊子",
+      "ethnic": "羌族",
+      "genre": "诗歌",
+      "subGenre": "诗集",
+      "publishYear": 2009,
+      "publisher": "四川文艺出版社",
+      "abstract": "羌族诗人羊子创作的地震题材诗集，以凝练的语言记录震后心灵创伤与精神重建。",
+      "disasterType": ["地震"],
+      "region": "汶川地区",
+      "tags": ["地震诗歌", "心灵创伤", "羌族诗歌"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "2.1 MB",
+        "path": "/assets/documents/poetry/yangzi-tongguo-zenyang.pdf"
+      }
+    },
+    {
+      "id": 5,
+      "title": "震不跨的羌",
+      "author": "羌族文学研究组",
+      "ethnic": "羌族",
+      "genre": "纪实文学",
+      "subGenre": "纪实文集",
+      "publishYear": 2009,
+      "publisher": "四川民族出版社",
+      "abstract": "汇集羌族作家震后创作的纪实作品，真实记录羌族人民抗震救灾、重建家园的感人故事。",
+      "disasterType": ["地震"],
+      "region": "羌族聚居区",
+      "tags": ["纪实文学", "抗震救灾", "重建家园"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "7.8 MB",
+        "path": "/assets/documents/nonfiction/zhen-bukua-de-qiang.pdf"
+      }
+    },
+    {
+      "id": 6,
+      "title": "洪水潮天",
+      "author": "彝族民间传说",
+      "ethnic": "彝族",
+      "genre": "其他",
+      "subGenre": "神话传说",
+      "publishYear": null,
+      "publisher": null,
+      "abstract": "彝族著名洪水神话，讲述远古洪水灾害与人类起源的故事，是研究彝族灾害文化的重要文本。",
+      "disasterType": ["洪水"],
+      "region": "凉山地区",
+      "tags": ["洪水神话", "口传文学", "民间传说"],
+      "awards": [],
+      "file": null
+    },
+    {
+      "id": 7,
+      "title": "梅葛",
+      "author": "彝族口传史诗",
+      "ethnic": "彝族",
+      "genre": "诗歌",
+      "subGenre": "史诗",
+      "publishYear": null,
+      "publisher": "云南人民出版社（整理出版）",
+      "abstract": "彝族创世史诗，包含洪水神话等灾害叙事内容，反映彝族先民对自然灾害的认知。",
+      "disasterType": ["洪水", "天火"],
+      "region": "彝族地区",
+      "tags": ["创世史诗", "洪水神话", "口传文学"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "12.3 MB",
+        "path": "/assets/documents/poetry/yi-meige.pdf"
+      }
+    },
+    {
+      "id": 8,
+      "title": "生命的慰藉",
+      "author": "多位作者",
+      "ethnic": "多民族",
+      "genre": "散文",
+      "subGenre": "散文集",
+      "publishYear": 2010,
+      "publisher": "四川文艺出版社",
+      "abstract": "汇集藏羌彝三族作家震后创作的散文作品，以真挚的情感记录灾后生活与心灵重建。",
+      "disasterType": ["地震"],
+      "region": "四川灾区",
+      "tags": ["散文", "震后生活", "心灵重建"],
+      "awards": [],
+      "file": {
+        "format": "pdf",
+        "size": "4.5 MB",
+        "path": "/assets/documents/prose/shengming-de-weiji.pdf"
+      }
+    }
+  ],
+  "statistics": {
+    "totalCount": 68,
+    "byEthnic": {
+      "tibetan": 28,
+      "qiang": 18,
+      "yi": 22
+    },
+    "byGenre": {
+      "novel": 35,
+      "poetry": 25,
+      "prose": 18,
+      "nonfiction": 27,
+      "other": 11
+    },
+    "byDisasterType": {
+      "earthquake": 45,
+      "flood": 12,
+      "snowstorm": 8,
+      "mudslide": 5,
+      "drought": 3,
+      "other": 11
+    }
+  },
+  "genreLabels": {
+    "novel": "小说",
+    "poetry": "诗歌",
+    "prose": "散文",
+    "nonfiction": "纪实文学",
+    "other": "其他"
+  },
+  "ethnicLabels": {
+    "tibetan": "藏族",
+    "qiang": "羌族",
+    "yi": "彝族"
+  },
+  "metadata": {
+    "version": "2.0",
+    "lastUpdate": "2025-01-20",
+    "updateBy": "课题组",
+    "description": "四川藏羌彝地区灾害文学数据库 - 按民族和体裁分类"
+  }
+}

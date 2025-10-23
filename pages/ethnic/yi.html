@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彝族文献专题 - 四川藏羌彝族灾害学史料</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .breadcrumb {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .breadcrumb a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            margin: 0 0.5rem;
+            color: #999;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #2e7d32 0%, #43a047 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(46, 125, 50, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '🎭';
+            position: absolute;
+            font-size: 15rem;
+            opacity: 0.1;
+            right: -3rem;
+            top: -3rem;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .intro-section h2 {
+            color: #2e7d32;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .intro-text {
+            color: #555;
+            line-height: 1.9;
+        }
+
+        .intro-text p {
+            margin-bottom: 1rem;
+        }
+
+        .intro-highlights {
+            background: #f1f8e9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #2e7d32;
+        }
+
+        .intro-highlights h3 {
+            color: #2e7d32;
+            margin-bottom: 1rem;
+        }
+
+        .intro-highlights ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .intro-highlights li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .intro-highlights li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .literary-forms {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .literary-forms h2 {
+            color: #2e7d32;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .forms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .form-card {
+            background: linear-gradient(135deg, #f1f8e9 0%, #e8f5e9 100%);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-top: 4px solid #2e7d32;
+            transition: all 0.3s;
+        }
+
+        .form-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .form-icon {
+            font-size: 2rem;
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .form-title {
+            color: #2e7d32;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .form-desc {
+            color: #555;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .special-focus {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: 2px solid #2e7d32;
+        }
+
+        .special-focus h2 {
+            color: #2e7d32;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .special-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .flood-myth-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .myth-text {
+            color: #555;
+            line-height: 1.9;
+        }
+
+        .myth-analysis {
+            background: #f1f8e9;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .myth-analysis h3 {
+            color: #2e7d32;
+            margin-bottom: 1rem;
+        }
+
+        .myth-points {
+            list-style: none;
+            padding: 0;
+        }
+
+        .myth-points li {
+            padding: 0.6rem 0;
+            color: #555;
+            border-bottom: 1px dashed #c8e6c9;
+        }
+
+        .myth-points li:last-child {
+            border-bottom: none;
+        }
+
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #2e7d32;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .literature-list {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .lit-card {
+            background: #f8f9fa;
+            border-left: 4px solid #2e7d32;
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .lit-card:hover {
+            background: #f1f8e9;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .lit-title {
+            color: #2e7d32;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .lit-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: #666;
+            flex-wrap: wrap;
+        }
+
+        .lit-brief {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 0.8rem;
+        }
+
+        .lit-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .lit-tag {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .comparison-table th {
+            background: #2e7d32;
+            color: white;
+            padding: 1rem;
+            text-align: left;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e0e0e0;
+            color: #555;
+        }
+
+        .comparison-table tr:hover {
+            background: #f1f8e9;
+        }
+
+        .footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .intro-grid,
+            .flood-myth-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">四川藏羌彝族灾害学史料</div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族分类</a></li>
+                <li><a href="../theme-classification.html">按主题分类</a></li>
+                <li><a href="../download-center.html">文献下载</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../ethnic-classification.html">按民族分类</a>
+            <span>></span>
+            <span>彝族文献</span>
+        </div>
+
+        <div class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">彝族灾害文学史料专题</h1>
+                <p class="hero-subtitle">火的民族，诗的国度——探索彝族灾害叙事传统</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">22</span>
+                        <span class="hero-stat-label">文献总数</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">9</span>
+                        <span class="hero-stat-label">专著数量</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">8</span>
+                        <span class="hero-stat-label">期刊论文</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">5</span>
+                        <span class="hero-stat-label">学位论文</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="intro-section">
+            <h2>彝族灾害文学研究概览</h2>
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <p>彝族是中国第六大少数民族，主要分布在云南、四川、贵州和广西等省区，其中四川凉山彝族自治州是最大的彝族聚居区。彝族拥有悠久的历史和灿烂的文化，创造了独特的彝文和丰富的文学遗产。</p>
+                    
+                    <p>彝族地区多山地高原，地质灾害频发。历史上，洪水、地震、干旱、泥石流等自然灾害给彝族人民带来深重灾难，也在彝族文学中留下了深刻印记。从远古洪水神话到当代灾害诗歌，彝族文学中的灾害叙事形式多样、内涵丰富。</p>
+
+                    <p>彝族灾害文学最具代表性的是洪水神话，如著名的创世史诗《梅葛》《阿细的先基》《查姆》等都包含了洪水毁灭与再生的母题。此外，彝族还有丰富的灾害诗歌、寓言、民间故事等文学形式，构成了完整的灾害叙事体系。</p>
+                </div>
+
+                <div class="intro-highlights">
+                    <h3>研究重点</h3>
+                    <ul>
+                        <li>洪水神话的类型与文化内涵</li>
+                        <li>创世史诗中的灾害叙事</li>
+                        <li>毕摩经典的灾害记载</li>
+                        <li>彝族诗歌的灾害书写</li>
+                        <li>现当代作家的灾害创作</li>
+                        <li>灾害文学的地域分布特征</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="literary-forms">
+            <h2>彝族灾害文学的表现形式</h2>
+            <div class="forms-grid">
+                <div class="form-card">
+                    <span class="form-icon">📜</span>
+                    <div class="form-title">洪水神话</div>
+                    <div class="form-desc">《梅葛》《阿细的先基》《查姆》等创世史诗中的洪水叙事，反映彝族对远古洪水灾害的集体记忆。</div>
+                </div>
+
+                <div class="form-card">
+                    <span class="form-icon">📖</span>
+                    <div class="form-title">毕摩经典</div>
+                    <div class="form-desc">彝族毕摩（祭司）掌握的宗教经典中记载了大量灾害成因、预防和祭祀仪式内容。</div>
+                </div>
+
+                <div class="form-card">
+                    <span class="form-icon">🎵</span>
+                    <div class="form-title">灾害诗歌</div>
+                    <div class="form-desc">彝族民间流传的各类诗歌中，包含对干旱、洪涝、瘟疫等灾害的描述和祈祷。</div>
+                </div>
+
+                <div class="form-card">
+                    <span class="form-icon">📚</span>
+                    <div class="form-title">民间故事</div>
+                    <div class="form-desc">彝族民间故事中的灾害题材作品，传承着防灾避灾的民间智慧和经验。</div>
+                </div>
+
+                <div class="form-card">
+                    <span class="form-icon">🐾</span>
+                    <div class="form-title">动物寓言</div>
+                    <div class="form-desc">以动物为主角的寓言故事中，蕴含着对自然灾害的认知和应对策略。</div>
+                </div>
+
+                <div class="form-card">
+                    <span class="form-icon">✍️</span>
+                    <div class="form-title">当代文学</div>
+                    <div class="form-desc">现当代彝族作家如阿库乌雾、吉狄马加等创作的灾害主题作品。</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="special-focus">
+            <h2>特别关注：彝族洪水神话《洪水潮天》</h2>
+            <p class="special-subtitle">彝族灾害文学的代表性作品</p>
+            <div class="flood-myth-content">
+                <div class="myth-text">
+                    <p><strong>《洪水潮天》</strong>是流传于四川凉山彝族地区的著名洪水神话，讲述了远古时期一场毁灭性洪水的故事。神话中，因为人类的罪恶，天神降下大洪水惩罚人类，只有兄妹二人幸存，他们躲入大葫芦中漂流，最终登陆重建人类文明。</p>
+
+                    <p>这个神话不仅是彝族对远古洪水灾害的记忆，也反映了彝族先民对灾害成因的解释、对生命延续的思考以及对重建家园的希望。神话中蕴含的"因果报应"观念、"天人感应"思想以及"生命再生"主题，构成了彝族灾害文化的核心内涵。</p>
+
+                    <p>《洪水潮天》在彝族各支系中有多种异文，凉山、云南、贵州等地的彝族都有类似的洪水神话流传，这反映了彝族分布地区曾经遭受过严重的洪水灾害，这一历史记忆通过口传文学代代相传。</p>
+                </div>
+
+                <div class="myth-analysis">
+                    <h3>研究价值分析</h3>
+                    <ul class="myth-points">
+                        <li><strong>历史价值：</strong>保存了彝族先民遭遇洪水灾害的历史记忆</li>
+                        <li><strong>文化价值：</strong>体现了彝族独特的灾害认知和宇宙观</li>
+                        <li><strong>文学价值：</strong>展现了彝族口传文学的叙事特征和艺术魅力</li>
+                        <li><strong>人类学价值：</strong>提供了研究彝族灾害文化的重要文本</li>
+                        <li><strong>比较研究价值：</strong>可与其他民族洪水神话进行跨文化比较</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>彝族灾害文学类型对比</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>文学类型</th>
+                        <th>代表作品</th>
+                        <th>灾害主题</th>
+                        <th>传承方式</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>创世史诗</strong></td>
+                        <td>《梅葛》《阿细的先基》《查姆》</td>
+                        <td>洪水、天火</td>
+                        <td>口传、毕摩传承</td>
+                    </tr>
+                    <tr>
+                        <td><strong>毕摩经典</strong></td>
+                        <td>《指路经》《祭祖经》</td>
+                        <td>瘟疫、旱灾、虫灾</td>
+                        <td>彝文抄本</td>
+                    </tr>
+                    <tr>
+                        <td><strong>民间诗歌</strong></td>
+                        <td>《阿诗玛》等叙事长诗</td>
+                        <td>自然灾害隐喻</td>
+                        <td>口头传唱</td>
+                    </tr>
+                    <tr>
+                        <td><strong>民间故事</strong></td>
+                        <td>动物寓言、传说故事</td>
+                        <td>洪水、地震、干旱</td>
+                        <td>口耳相传</td>
+                    </tr>
+                    <tr>
+                        <td><strong>当代文学</strong></td>
+                        <td>吉狄马加诗歌、小说创作</td>
+                        <td>现代灾害反思</td>
+                        <td>书面出版</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>重点推荐文献</h2>
+            <div class="literature-list">
+                <div class="lit-card">
+                    <div class="lit-title">彝族文学史</div>
+                    <div class="lit-meta">
+                        <span>📝 彝族文学史编写组</span>
+                        <span>🏢 四川民族出版社</span>
+                        <span>📅 1990年</span>
+                    </div>
+                    <div class="lit-brief">
+                        系统梳理彝族文学发展历程，重点记录了彝族洪水神话、灾害诗歌、阶级斗争时期的灾害文学等内容，为研究彝族灾害文学提供了权威性史料基础。
+                    </div>
+                    <div class="lit-tags">
+                        <span class="lit-tag">文学史</span>
+                        <span class="lit-tag">史料支撑</span>
+                        <span class="lit-tag">重点文献</span>
+                    </div>
+                </div>
+
+                <div class="lit-card">
+                    <div class="lit-title">彝族洪水神话研究</div>
+                    <div class="lit-meta">
+                        <span>📝 研究者</span>
+                        <span>📰 学术期刊</span>
+                        <span>📅 年份</span>
+                    </div>
+                    <div class="lit-brief">
+                        深入分析彝族洪水神话的类型、分布、文化内涵及传承情况，探讨洪水神话与彝族历史、宗教、社会的关系，为理解彝族灾害文化提供重要视角。
+                    </div>
+                    <div class="lit-tags">
+                        <span class="lit-tag">神话研究</span>
+                        <span class="lit-tag">理论支撑</span>
+                    </div>
+                </div>
+
+                <div class="lit-card">
+                    <div class="lit-title">《梅葛》中的灾害叙事研究</div>
+                    <div class="lit-meta">
+                        <span>📝 研究者</span>
+                        <span>🎓 高校</span>
+                        <span>📅 年份</span>
+                    </div>
+                    <div class="lit-brief">
+                        以彝族创世史诗《梅葛》为研究对象，分析其中的洪水、天火等灾害叙事，探讨史诗中体现的彝族宇宙观、生命观和灾害认知。
+                    </div>
+                    <div class="lit-tags">
+                        <span class="lit-tag">史诗研究</span>
+                        <span class="lit-tag">案例分析</span>
+                    </div>
+                </div>
+
+                <div class="lit-card">
+                    <div class="lit-title">彝族毕摩文化与灾害应对</div>
+                    <div class="lit-meta">
+                        <span>📝 研究者</span>
+                        <span>📰 期刊</span>
+                        <span>📅 年份</span>
+                    </div>
+                    <div class="lit-brief">
+                        研究彝族毕摩掌握的宗教经典中关于灾害的记载，分析毕摩在灾害预防、应对和灾后仪式中的作用，揭示彝族传统灾害应对体系。
+                    </div>
+                    <div class="lit-tags">
+                        <span class="lit-tag">宗教文化</span>
+                        <span class="lit-tag">民俗研究</span>
+                        <span class="lit-tag">方法参考</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</p>
+            <p>课题负责人：龙静 | 四川大学</p>
+        </div>
+    </footer>
+</body>
+</html>

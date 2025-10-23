@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藏族灾害纪实文学 - 灾语研录网</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #d84315 0%, #ff7043 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .filter-bar {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-bar label {
+            font-weight: bold;
+            color: var(--text-secondary);
+        }
+
+        .filter-bar select {
+            padding: 0.6rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+        }
+
+        .works-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .work-card {
+            background: white;
+            border-left: 4px solid #d84315;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+
+        .work-title {
+            color: #d84315;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+        }
+
+        .work-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+
+        .work-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            background: #ffe0d2;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .work-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #ffe0d2;
+            color: #d84315;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        /* 纪实文学特色：史料价值标注模块 */
+        .document-value {
+            background: #fff8f5;
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            margin-top: 1rem;
+            border-left: 3px solid #d84315;
+            font-size: 0.9rem;
+        }
+
+        .document-value h4 {
+            color: #d84315;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .document-value p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">灾语研录网</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../../index.html">首页</a></li>
+                <li><a href="../literature-search.html">文献检索</a></li>
+                <li><a href="../ethnic-classification.html">按民族浏览</a></li>
+                <li><a href="../genre-classification.html">按体裁浏览</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>📜 藏族灾害纪实文学</h1>
+            <p style="font-size: 1.2rem;">以史料笔触定格灾难瞬间，用深度叙事留存民族记忆</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../../index.html">首页</a>
+            <span>></span>
+            <a href="../genre-classification.html">按体裁分类</a>
+            <span>></span>
+            <span>藏族纪实文学</span>
+        </div>
+
+        <!-- 介绍 -->
+        <div class="intro-section">
+            <h2>藏族灾害纪实文学概述</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                藏族灾害纪实文学是兼具"史料性、叙事性、思想性"的文学类型，区别于散文的个人化表达与诗歌的情感化凝练，以"系统记录、深度分析"为核心特质。这类作品多以重大灾害事件为核心（如汶川地震、玉树地震、藏区特大雪灾），通过田野调查、人物访谈、文献梳理等方式，全面呈现灾害的"发生-救援-重建"全过程，既包含具体的灾害数据、救援案例、重建政策，也深入探讨灾害对藏区社会结构、文化传承、生态环境的长期影响。
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+                作品作者多为长期关注藏区的学者、记者或本土文化工作者，创作周期长（通常为灾害后1-3年），文本兼具文学可读性与学术史料价值，既是普通读者了解藏区灾害史的窗口，也是灾害人类学、民族学研究的重要一手资料。
+            </p>
+        </div>
+
+        <!-- 筛选栏 -->
+        <div class="filter-bar">
+            <label>时期：</label>
+            <select>
+                <option>全部</option>
+                <option>2010年后</option>
+                <option>2000-2010年</option>
+                <option>2000年前</option>
+            </select>
+
+            <label>作者类型：</label>
+            <select>
+                <option>全部</option>
+                <option>学者</option>
+                <option>记者</option>
+                <option>本土文化工作者</option>
+            </select>
+
+            <label>灾害事件：</label>
+            <select>
+                <option>全部</option>
+                <option>玉树地震（2010）</option>
+                <option>汶川地震（2008）</option>
+                <option>藏区特大雪灾（1995/2008）</option>
+            </select>
+
+            <label>排序：</label>
+            <select>
+                <option>按灾害发生时间</option>
+                <option>按出版年份</option>
+                <option>按作者</option>
+            </select>
+        </div>
+
+        <!-- 作品列表 -->
+        <div class="works-grid">
+            <!-- 作品1 -->
+            <div class="work-card">
+                <div class="work-title">玉树地震纪实：废墟上的重生</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：徐新建（主编）</span>
+                    <span>📅 出版：2011年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：藏族</span>
+                    <span>⚠️ 灾害事件：玉树地震（2010）</span>
+                </div>
+                <div class="work-excerpt">
+                    本书是"汶川地震文学人类学纪实"系列的延伸成果，由四川大学文学人类学研究中心团队历时1年田野调查完成。全书分为"灾难瞬间""救援行动""文化重建""生态修复"四编，既有对玉树地震震级、受灾范围、伤亡人数等基础数据的梳理，也包含大量一手访谈记录——如结古寺僧人参与救援的口述、藏族牧民重建家园的故事、文化工作者抢救《格萨尔》史诗传承人的经历等。
+                    <br><br>
+                    书中特别关注"文化重建"议题：记录震后藏式民居重建中的传统工艺传承（如石砌、木雕）、寺院修复中的宗教仪轨恢复、民间艺术节对灾后心理疏导的作用等，提出"灾害不仅是自然事件，更是文化记忆重构的契机"的核心观点。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">玉树地震</span>
+                    <span class="tag">文化重建</span>
+                    <span class="tag">学术团队创作</span>
+                    <span class="tag">田野调查</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录玉树地震后首批藏区文化重建政策文件（如《玉树藏族自治州非物质文化遗产抢救方案》）；2. 包含30余位受灾群众、救援人员的口述实录，为灾害人类学研究提供一手资料；3. 附玉树地震受灾区域地图、藏式民居重建图纸等可视化资料。</p>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="work-card">
+                <div class="work-title">雪落高原：藏区雪灾史话（1949-2008）</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：降边嘉措、吴伟</span>
+                    <span>📅 出版：2009年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：藏族</span>
+                    <span>⚠️ 灾害类型：雪灾</span>
+                </div>
+                <div class="work-excerpt">
+                    本书是国内首部系统梳理藏区现代雪灾史的纪实作品，作者团队通过查阅西藏自治区档案馆、青海省气象局等机构的历史资料，结合对藏区老牧民的访谈，详细记录了1949-2008年间藏区（西藏、青海、四川、甘肃）发生的12次特大雪灾。
+                    <br><br>
+                    全书以"事件-应对-影响"为脉络，每章聚焦一次雪灾：如1955年那曲雪灾（藏区首次大规模现代抗灾）、1995年藏北雪灾（传统互助与现代救援结合）、2008年川西藏区雪灾（与汶川地震叠加应对）等。书中特别整理了藏族传统雪灾预警智慧（如通过动物行为、天象变化判断雪情）、牧区抗灾组织形式（如"部落互助""寺院统筹"），并对比分析不同时期雪灾应对模式的演变，探讨气候变化背景下藏区雪灾的防治策略。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">藏区雪灾史</span>
+                    <span class="tag">传统抗灾智慧</span>
+                    <span class="tag">气候研究</span>
+                    <span class="tag">跨学科视角</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录1949-2008年藏区雪灾气象数据、受灾人口与经济损失统计表格；2. 整理10余份藏族老牧民关于传统雪灾应对的口述档案；3. 附藏区雪灾高发区域分布图、不同时期抗灾工具对比图。</p>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="work-card">
+                <div class="work-title">汶川地震中的藏区：阿坝州灾后重建纪实</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：马丽华</span>
+                    <span>📅 出版：2010年</span>
+                    <span>📖 载体：纪实专著</span>
+                    <span>🏔️ 关联民族：藏族、羌族</span>
+                    <span>⚠️ 灾害事件：汶川地震（2008）</span>
+                </div>
+                <div class="work-excerpt">
+                    本书聚焦汶川地震中阿坝州藏区（马尔康、金川、壤塘等县）的受灾与重建，作者历时2年多次深入藏区，以"行走笔记"的形式记录灾后重建的全过程。书中既有对地震造成的藏式民居损毁、寺院破坏、生态灾难的实地调查，也详细描写广东、浙江等援建省份与藏区的协作模式——如"藏式风格+现代标准"的民居重建、"非遗传承+产业发展"的文化重建、"生态保护+旅游开发"的经济重建等。
+                    <br><br>
+                    书中特别关注"多民族共居区的重建"：记录藏族、羌族、汉族群众在重建中的互助故事，分析灾后重建对藏区社会关系、文化认同的影响。附录部分收录《阿坝州藏区灾后重建总体规划（2008-2012）》要点，为研究灾后跨区域、多民族协作重建提供重要参考。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">汶川地震</span>
+                    <span class="tag">阿坝州藏区</span>
+                    <span class="tag">对口援建</span>
+                    <span class="tag">多民族协作</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录阿坝州藏区13个县的地震受灾统计表（含藏式民居、寺院损毁数据）；2. 记录20余位援建干部、藏族群众的重建访谈；3. 附藏区灾后重建典型案例平面图（如马尔康藏式新城、壤塘觉囊文化中心）。</p>
+                </div>
+            </div>
+
+            <!-- 作品4 -->
+            <div class="work-card">
+                <div class="work-title">格萨尔与灾难：藏区灾害叙事的人类学考察</div>
+                <div class="work-meta">
+                    <span>✍️ 作者：完德加</span>
+                    <span>📅 出版：2023年</span>
+                    <span>📖 载体：学术纪实</span>
+                    <span>🏔️ 关联民族：藏族</span>
+                    <span>⚠️ 研究主题：灾害叙事</span>
+                </div>
+                <div class="work-excerpt">
+                    本书以文学人类学视角，系统考察《格萨尔》史诗及藏区民间故事中的灾害叙事，是"灾害纪实"与"文化研究"结合的创新作品。作者通过对西藏那曲、四川甘孜、青海果洛等藏区的田野调查，收集了大量与灾害相关的《格萨尔》变体文本、民间口头故事，分析其中"洪水、地震、瘟疫"等灾害意象的文化内涵——如《格萨尔·降服妖魔》中的"地震叙事"与藏族神山信仰的关联，《洪水潮天》故事与藏区生态伦理的关系等。
+                    <br><br>
+                    书中还对比了传统灾害叙事与现代灾害文学的差异：如传统叙事中"灾害是神的惩罚"的观念，与现代文学中"灾害与人类活动、气候变化关联"的认知转变，为理解藏区灾害文化的传承与演变提供新视角。
+                </div>
+                <div class="work-tags">
+                    <span class="tag">《格萨尔》研究</span>
+                    <span class="tag">灾害叙事</span>
+                    <span class="tag">文学人类学</span>
+                    <span class="tag">田野调查</span>
+                </div>
+                <!-- 史料价值标注 -->
+                <div class="document-value">
+                    <h4>史料价值</h4>
+                    <p>1. 收录8个藏区《格萨尔》灾害叙事变体的原文（藏汉对照）；2. 整理30余位《格萨尔》说唱艺人关于灾害故事的口述记录；3. 附藏区《格萨尔》灾害叙事分布地图及文化解读。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示信息 -->
+        <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+            <p>共6部藏族灾害纪实文学作品 | 更多作品陆续添加中...</p>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>文学人类学视角下四川藏、羌、彝族灾害学史料整理与研究</h3>
+                    <p>课题负责人：龙静 | 四川大学灾后重建与管理学院、文学与新闻学院</p>
+                    <p>课题周期：2025年6月 - 2026年6月</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>快速链接</h4>
+                        <a href="../literature-search.html">文献检索</a>
+                        <a href="../ethnic-classification.html">民族分类</a>
+                        <a href="../genre-classification.html">体裁分类</a>
+                        <a href="../download-center.html">文献下载</a>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>关于我们</h4>
+                        <a href="#contact">联系方式</a>
+                        <a href="#copyright">版权声明</a>
+                        <a href="#update">更新记录</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 四川大学 | 仅供学术研究使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>
